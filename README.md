@@ -107,7 +107,7 @@ Mỗi thành viên ghép cặp với một người ngoài nhóm, giữ riêng p
 
 | Người phỏng vấn (mã học viên) | Interview Record | Nơi điền liên kết bản ghi nếu lưu trực tuyến |
 | --- | --- | --- |
-| 2A202603489 | [Phiếu ghi chép](interviews/2A202603489-notes.md) | [Liên kết bản ghi](interviews/2A202603489-recording-link.md) |
-| 2A202603510 | [Phiếu ghi chép](interviews/2A202603510-notes.md) | [Liên kết bản ghi](interviews/2A202603510-recording-link.md) |
+| 2A202603489 | [Phiếu ghi chép](interview/2A202603489-notes.md) | [Liên kết bản ghi](interview/2A202603489-recording-link.md) |
+| 2A202603510 | [Phiếu ghi chép](interview/2A202603510-notes.md) | [Liên kết bản ghi](interview/2A202603510-recording-link.md) |
 
 Kết thúc lượt hỏi, ghi lại hành động mà người tham gia thực sự đã làm và hệ quả họ kể. Nếu chưa rõ người phụ trách được chốt lúc nào, ghi “chưa rõ”. Chỉ đặt trong ngoặc kép những câu nhớ đúng nguyên văn hoặc đã đối chiếu với bản ghi. Với bản ghi trực tuyến, cấp quyền xem cho giảng viên/TA và giữ liên kết ở chế độ riêng tư.
