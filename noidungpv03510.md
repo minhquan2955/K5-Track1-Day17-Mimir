@@ -1,0 +1,12 @@
+- **Người phỏng vấn:** Lần gần nhất bạn thực hiện một cuộc họp online là khi nào?
+- **Người được phỏng vấn:** Gần nhất mình thực hiện một cuộc họp online là buổi **mentor duty cách đây 2 - 3 ngày**[1].
+- **Người phỏng vấn:** Trong cuộc họp đó, bạn có cần phải note (ghi chú) hay ghi nhớ lại những gì anh mentor nói không?
+- **Người được phỏng vấn:** Mình có cần **note lại một vài điều mentor dặn cho nhóm**[1].
+- **Người phỏng vấn:** Bình thường bạn sẽ note bằng cách nào?
+- **Người được phỏng vấn:** Mình thường note bằng cách **ghi vào Zalo (mục My Document / Cloud của tôi)** hoặc **lưu vào ứng dụng Ghi chú**[1].
+- **Người phỏng vấn:** Bạn có thấy việc đó tốn nhiều thời gian hay phiền phức không?
+- **Người được phỏng vấn:** Hiện tại đây là giải pháp duy nhất mình làm, đương nhiên nó gọn hơn so với việc tự nhớ. Nhưng mình cũng **mong muốn có công cụ tự động giúp mình**[1].
+- **Người phỏng vấn:** Khi ghi nhớ như thế, có khi nào bạn bị quên không?
+- **Người được phỏng vấn:** Nếu không note thành một task (công việc) cụ thể thì sẽ bị quên, tỷ lệ quên **gần như là 70%**[1].
+- **Người phỏng vấn:** Khi bị quên như thế thì có ảnh hưởng nhiều đến công việc phát triển (build) sản phẩm không?
+- **Người được phỏng vấn:** Có ảnh hưởng. Ví dụ anh mentor khuyên nên xây dựng một tính năng nào đó khá hay, nhưng mình lại quên đi nên sẽ bị **miss (bỏ lỡ) tính năng hay** đó[2].
