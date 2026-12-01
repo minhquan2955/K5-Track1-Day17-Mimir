@@ -95,6 +95,8 @@ Giả thuyết mang sang Chặng 2 là người theo dõi việc sau họp có t
 4. **Phút 9–13 · Tìm hiểu kết quả và ảnh hưởng.** “Rồi chuyện gì xảy ra với việc đó?” Nếu đã bàn giao, hỏi lúc nào và bàn giao cho ai. Nếu người kể nhắc đến việc phải đợi, hỏi “Trong lúc đó, bạn làm được những phần nào?” Nếu mọi việc diễn ra suôn sẻ, hỏi điều gì giúp họ làm tiếp được.
 5. **Phút 13–15 · Kiểm tra lại chi tiết và kết thúc.** Nếu còn thời gian, hỏi “Bạn nhớ lần nào khác diễn ra giống hoặc khác lần này không?” Nhắc lại ngắn gọn trình tự bạn vừa nghe, rồi hỏi “Mình có nghe nhầm hoặc bỏ sót chỗ nào không?” Cảm ơn người tham gia và lưu lại ghi chép ngay sau lượt hỏi.
 
+Kịch bản chi tiết từng câu nói, nhánh rẽ và tín hiệu cần nghe: [kich-ban-phong-van.md](kich-ban-phong-van.md).
+
 Dùng mỗi câu hỏi phụ khi câu chuyện còn thiếu chi tiết tương ứng. Nếu người tham gia đã kể rõ một phần, chuyển tiếp từ chi tiết cuối họ vừa nhắc.
 
 | Khi người tham gia…          | Cách hỏi tiếp                                                       |
@@ -137,7 +139,7 @@ Khi người tham gia đề xuất công cụ hoặc nói họ sẽ dùng một 
 
 Trong lượt của Quân, câu hỏi về cách ghi chú “bình thường” kéo câu chuyện sang thói quen dùng Zalo hoặc ứng dụng Ghi chú. Câu hỏi về ảnh hưởng dẫn đến một ví dụ có thể xảy ra. Guide đã chỉnh bám theo một việc trong buổi họp cụ thể để làm rõ nhóm có chốt người phụ trách hay chưa, người kể đã làm gì và điều gì thực sự xảy ra sau đó. [Phiếu phỏng vấn của Quân](interview/2A202603510-notes.md)
 
-[Nhóm bổ sung sau khi đối chiếu lượt của Ba: chi tiết nào từ lượt đó làm nhóm giữ hoặc sửa câu hỏi nào, và vì sao.]
+Lượt của Ba cho thấy hai chỗ cần giữ trong guide đã chỉnh. Thứ nhất, câu tuyển người phải hỏi riêng về việc **theo dõi người khác sau họp**. Câu tuyển của Ba gộp “theo dõi” với “ghi chú”, nên người tham gia trả lời về việc ghi lại phần việc của chính mình và buổi phỏng vấn không chạm tới khâu tìm lại ai đã nhận việc. Thứ hai, cần bám vào một việc cụ thể trong buổi họp gần nhất thay vì hỏi tần suất. Khi được hỏi có bỏ sót thông tin không, người tham gia nói riêng buổi thứ Bảy thì không, phần còn lại chuyển sang thói quen chung và ý kiến về công cụ ghi chép do người phỏng vấn gợi ra, nên chưa có hành vi hay hậu quả cụ thể nào để kiểm tra giả thuyết. [Phiếu phỏng vấn của Ba](interview/2A202603489-notes.md)
 
 ### Practice Reflection
 
@@ -149,9 +151,9 @@ Trong lượt của Quân, câu hỏi về cách ghi chú “bình thường” 
 
 #### Nguyễn Văn Ba — 2A202603489
 
-1. **Câu hỏi mở được tình huống cụ thể.** [Ba bổ sung câu đã hỏi và tình huống người tham gia kể.]
-2. **Điểm cần làm tốt hơn.** [Ba bổ sung một chỗ hỏi quá chung, dẫn dắt hoặc bỏ lỡ tín hiệu và cách hỏi lại.]
-3. **Chỗ sửa trong guide và lý do.** [Ba bổ sung câu hỏi đã sửa sau khi nhóm đối chiếu hai lượt phỏng vấn và lý do sửa.]
+1. **Câu hỏi mở được tình huống cụ thể.** Mình hỏi “Cái buổi họp gần nhất là vào hôm nào nhỉ?” rồi “Lúc tan họp thì bạn có làm gì với cái note đấy không?” Người tham gia nhớ buổi họp thứ Bảy tuần trước và kể đã dựa vào ghi chú phần việc được giao để bắt đầu lên kế hoạch làm việc.
+2. **Điểm cần làm tốt hơn.** Câu tuyển người của mình gộp việc theo dõi người khác với việc ghi chú, nên người tham gia chỉ kể về phần việc của chính mình. Sau đó mình hỏi theo tần suất (“thường có bị bỏ sót thông tin không”, “tần suất quên có lớn không”) thay vì chọn một việc cụ thể trong buổi thứ Bảy để hỏi ai nhận, lúc nào, và sau họp có ai phải đi hỏi lại không. Câu cuối mình hỏi ý kiến về một công cụ ghi chú và tóm tắt việc, rồi gợi ý luôn “sắp xếp gọn gàng”, “dễ tìm kiếm”: câu này làm lộ solution và dẫn dắt câu trả lời. Lần sau, khi người tham gia nói từng bị rối lúc vừa họp vừa làm việc khác, mình sẽ hỏi “Lần gần nhất chuyện đó xảy ra là khi nào, sau đó bạn đã làm gì?”
+3. **Chỗ sửa trong guide và lý do.** Mình giữ câu tuyển người hỏi thẳng về buổi họp mà sau đó người tham gia cần theo dõi ai làm phần nào, và không gộp với chuyện ghi chú. Mình cũng giữ quy tắc: khi câu chuyện chuyển sang công cụ hoặc tính năng, quay lại bằng câu “Lúc đó bạn đang cần làm gì và đã xử lý thế nào?”, và người phỏng vấn không tự nêu ý tưởng công cụ trong buổi hỏi.
 
 #### Đỗ Thị Thanh Bình — 2A202603709
 
@@ -165,4 +167,4 @@ Trong lượt của Quân, câu hỏi về cách ghi chú “bình thường” 
 | ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
 | Nguyễn Minh Quân — 2A202603510 | Dùng Codex đối chiếu repo với yêu cầu nộp, tạo cấu trúc `TEAM.md`, chuẩn hóa thư mục `interview/` và soạn phần Chặng 4 dựa trên ghi chép của Quân. | Bản nháp mới dựa trên lượt của Quân. Ghi chép chỉ nêu ước lượng về việc quên và một ví dụ giả định về hậu quả. |
 | Đỗ Thị Thanh Bình — 2A202603709 | Dùng Claude soạn kịch bản phỏng vấn rút gọn từ guide của nhóm, tách transcript khỏi phần tóm tắt tự động, soạn Interview Record và nháp Reflection. | Phần tóm tắt tự động kèm transcript có diễn giải thêm ngoài lời người kể, nên chỉ giữ lời thoại gốc làm transcript. Mình đọc lại Interview Record và Reflection, đối chiếu với bản ghi. |
-| [Thành viên bổ sung nếu có]    | [Ghi công cụ và phần việc được hỗ trợ.]                                                                                                            | [Ghi điểm cần sửa và cách đã xử lý.]                                                                           |
+| Nguyễn Văn Ba — 2A202603489 | Dùng công cụ chép lời và tóm tắt tự động cho bản ghi âm; dùng Claude soạn kịch bản phỏng vấn chi tiết ([kich-ban-phong-van.md](kich-ban-phong-van.md)), điền Interview Record và nháp Reflection. | Bản chép lời nhận nhầm tên người tham gia (Chinh thành “Trinh/Trình”). Bản tóm tắt tự động diễn giải thêm (“nhu cầu thị trường”), ghi gợi ý “sắp xếp gọn, dễ tìm kiếm” của người phỏng vấn thành mong muốn của người tham gia, và bỏ mất chi tiết buổi thứ Bảy không bị sót thông tin. Mình viết lại Interview Record từ bản chép lời, chỉ giữ hành vi người tham gia kể và trích nguyên văn từ bản chép lời. |
