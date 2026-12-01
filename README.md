@@ -1,5 +1,7 @@
 ﻿# Case 6 — Meeting notes: Biên bản và chia việc tự động
 
+Nhóm Mimir · [Danh sách thành viên](TEAM.md)
+
 ## Chặng 1 — Problem Hypothesis Brief
 
 Các nhận định dưới đây là giả thuyết để kiểm tra khi phỏng vấn.
@@ -18,11 +20,11 @@ Biên bản kèm danh sách việc → thành viên đọc lại phần mình nh
 
 ### 3. Actor — Ai liên quan đến việc bàn giao?
 
-| Actor | Họ đang làm gì? | Pain hoặc hậu quả có thể có | Họ hưởng lợi thế nào? |
-| --- | --- | --- | --- |
-| Người theo dõi việc sau họp | Kiểm tra từng phần trước khi ghép bài hoặc giao kết quả. | Muốn hỏi tiến độ nhưng phải dò lại xem ai nhận phần đó. | Biết hỏi đúng người ngay khi cần. |
-| Người nhận việc | Làm phần mình đã nhận và chuyển cho người kế tiếp. | Có thể nhớ khác người điều phối về phạm vi hoặc hạn giao. | Có dịp xác nhận lại phần mình chịu trách nhiệm. |
-| Người chờ bàn giao | Dùng kết quả của một thành viên để làm tiếp. | Phải chờ khi chưa biết phần mình cần bao giờ mới có. | Sắp xếp được phần việc phụ thuộc vào người khác. |
+| Actor                       | Họ đang làm gì?                                          | Pain hoặc hậu quả có thể có                               | Họ hưởng lợi thế nào?                            |
+| --------------------------- | -------------------------------------------------------- | --------------------------------------------------------- | ------------------------------------------------ |
+| Người theo dõi việc sau họp | Kiểm tra từng phần trước khi ghép bài hoặc giao kết quả. | Muốn hỏi tiến độ nhưng phải dò lại xem ai nhận phần đó.   | Biết hỏi đúng người ngay khi cần.                |
+| Người nhận việc             | Làm phần mình đã nhận và chuyển cho người kế tiếp.       | Có thể nhớ khác người điều phối về phạm vi hoặc hạn giao. | Có dịp xác nhận lại phần mình chịu trách nhiệm.  |
+| Người chờ bàn giao          | Dùng kết quả của một thành viên để làm tiếp.             | Phải chờ khi chưa biết phần mình cần bao giờ mới có.      | Sắp xếp được phần việc phụ thuộc vào người khác. |
 
 Ưu tiên phỏng vấn **người trực tiếp theo dõi việc sau họp**. Một thành viên có thể chỉ biết phần mình làm, còn người đi hỏi tiến độ có thể kể cả lúc cần thông tin lẫn cách họ tìm ra người phụ trách. Vai trò này có thể do bất kỳ thành viên nào đảm nhận.
 
@@ -41,35 +43,35 @@ Tình huống giả định là sau một buổi họp chia việc, người ph�
 
 ### 6. Evidence — Bằng chứng cần tìm
 
-| Cần kiểm tra | Evidence làm nhóm tin hơn | Evidence làm nhóm nghi ngờ hoặc bác bỏ |
-| --- | --- | --- |
-| Situation có thật | Người kể nhớ một đầu việc họ cần hỏi tiến độ sau buổi họp gần nhất. | Họ chỉ dự họp, còn người khác theo dõi việc bàn giao. |
-| Pain có ý nghĩa | Họ nhớ có người nhận việc trong buổi họp nhưng phải dò lại nhiều tin nhắn để tìm tên. | Họ biết ngay cần hỏi ai, chỉ muốn biết người đó đã làm đến đâu. |
-| Workaround tồn tại | Họ kể được đã tìm ở đâu, nhắn cho ai và nhận được câu trả lời nào. | Người đầu tiên nhận việc chính là người trả lời sau cuộc họp. Chi tiết này nghiêng về B. |
-| Consequence tồn tại | Có phần việc cụ thể phải lùi lại trong khi chờ xác nhận người phụ trách. | Một câu hỏi được trả lời ngay và người kể vẫn ghép bài theo kế hoạch. |
-| Pattern có lặp | Người kể nhớ thêm một lần khác phải tìm lại thỏa thuận cũ. | Đây là lần duy nhất họ gặp chuyện đó; các lần bàn giao khác diễn ra suôn sẻ. |
+| Cần kiểm tra        | Evidence làm nhóm tin hơn                                                             | Evidence làm nhóm nghi ngờ hoặc bác bỏ                                                   |
+| ------------------- | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Situation có thật   | Người kể nhớ một đầu việc họ cần hỏi tiến độ sau buổi họp gần nhất.                   | Họ chỉ dự họp, còn người khác theo dõi việc bàn giao.                                    |
+| Pain có ý nghĩa     | Họ nhớ có người nhận việc trong buổi họp nhưng phải dò lại nhiều tin nhắn để tìm tên. | Họ biết ngay cần hỏi ai, chỉ muốn biết người đó đã làm đến đâu.                          |
+| Workaround tồn tại  | Họ kể được đã tìm ở đâu, nhắn cho ai và nhận được câu trả lời nào.                    | Người đầu tiên nhận việc chính là người trả lời sau cuộc họp. Chi tiết này nghiêng về B. |
+| Consequence tồn tại | Có phần việc cụ thể phải lùi lại trong khi chờ xác nhận người phụ trách.              | Một câu hỏi được trả lời ngay và người kể vẫn ghép bài theo kế hoạch.                    |
+| Pattern có lặp      | Người kể nhớ thêm một lần khác phải tìm lại thỏa thuận cũ.                            | Đây là lần duy nhất họ gặp chuyện đó; các lần bàn giao khác diễn ra suôn sẻ.             |
 
 ### Chốt Problem Hypothesis và lưu các hướng giải quyết
 
 Giả thuyết mang sang Chặng 2 là người theo dõi việc sau họp có thể bị chậm ở khâu bàn giao vì khó tìm lại ai đã nhận một đầu việc. A chỉ đứng vững nếu thỏa thuận đã có từ trong cuộc họp và việc tìm lại nó thực sự ảnh hưởng đến công việc. Nếu người phụ trách chỉ được chọn sau đó, nhóm sẽ chuyển sang tìm hiểu cách chốt việc. Nếu hỏi lại rất nhanh và chẳng ai phải chờ, cần xem lại mức độ đáng giải của vấn đề.
 
-| Hướng giải quyết có thể có | AI / Không sử dụng AI |
-| --- | --- |
-| Dành phút cuối buổi họp để từng người nhắc lại phần mình nhận. | Không sử dụng AI |
-| Ghim một tin nhắn ghi đầu việc, người nhận và hạn bàn giao. | Không sử dụng AI |
-| Để người nhận tự kéo thẻ việc về tên mình trên bảng chung. | Không sử dụng AI |
-| Từ bản chép lời, soạn danh sách việc và trích câu nói tương ứng để thành viên kiểm tra. | AI |
-| Đánh dấu những việc đã bàn mà chưa nghe ai nhận để người chủ trì hỏi lại trước khi kết thúc. | AI |
+| Hướng giải quyết có thể có                                                                   | AI / Không sử dụng AI |
+| -------------------------------------------------------------------------------------------- | --------------------- |
+| Dành phút cuối buổi họp để từng người nhắc lại phần mình nhận.                               | Không sử dụng AI      |
+| Ghim một tin nhắn ghi đầu việc, người nhận và hạn bàn giao.                                  | Không sử dụng AI      |
+| Để người nhận tự kéo thẻ việc về tên mình trên bảng chung.                                   | Không sử dụng AI      |
+| Từ bản chép lời, soạn danh sách việc và trích câu nói tương ứng để thành viên kiểm tra.      | AI                    |
+| Đánh dấu những việc đã bàn mà chưa nghe ai nhận để người chủ trì hỏi lại trước khi kết thúc. | AI                    |
 
 ## Chặng 2 — Chuẩn bị phỏng vấn
 
 ### Ba điều cần học (Big 3)
 
-| Điều cần học | Evidence cần tìm | Điều gì khiến nhóm xem lại giả thuyết? |
-| --- | --- | --- |
-| 1. Người phụ trách được chốt lúc nào? | Lời nói hoặc hành động lúc giao một việc cụ thể, kể từ khi việc đó được nhắc tới. | Mãi sau buổi họp mới có người nhận. |
-| 2. Người theo dõi đã làm gì khi cần biết tiến độ? | Thứ tự các bước họ đã làm, kể cả khi chỉ cần hỏi thẳng một người. | Họ biết rõ người nhận ngay từ đầu. |
-| 3. Cách theo dõi hiện tại có gây trở ngại đáng kể không? | Việc gì đã xảy ra trong lúc chờ và phần việc cuối cùng được bàn giao thế nào. | Việc hỏi lại hầu như không tốn công, cũng không ảnh hưởng đến ai. |
+| Điều cần học                                             | Evidence cần tìm                                                                  | Điều gì khiến nhóm xem lại giả thuyết?                            |
+| -------------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| 1. Người phụ trách được chốt lúc nào?                    | Lời nói hoặc hành động lúc giao một việc cụ thể, kể từ khi việc đó được nhắc tới. | Mãi sau buổi họp mới có người nhận.                               |
+| 2. Người theo dõi đã làm gì khi cần biết tiến độ?        | Thứ tự các bước họ đã làm, kể cả khi chỉ cần hỏi thẳng một người.                 | Họ biết rõ người nhận ngay từ đầu.                                |
+| 3. Cách theo dõi hiện tại có gây trở ngại đáng kể không? | Việc gì đã xảy ra trong lúc chờ và phần việc cuối cùng được bàn giao thế nào.     | Việc hỏi lại hầu như không tốn công, cũng không ảnh hưởng đến ai. |
 
 ### Conversation Guide dùng cho lượt đầu
 
@@ -79,11 +81,11 @@ Giả thuyết mang sang Chặng 2 là người theo dõi việc sau họp có t
 
 **Mở câu chuyện.** “Bạn kể mình nghe về buổi họp hôm đó nhé. Nhóm đang làm gì và khi tan họp thì bạn làm gì tiếp theo?”
 
-| Điều cần học | Câu hỏi chính |
-| --- | --- |
+| Điều cần học           | Câu hỏi chính                                                                                                               |
+| ---------------------- | --------------------------------------------------------------------------------------------------------------------------- |
 | 1. Thời điểm nhận việc | “Mình lấy một việc cụ thể hôm đó nhé. Từ lúc mọi người nhắc đến việc ấy cho tới lúc có người nhận, chuyện diễn ra thế nào?” |
-| 2. Cách theo dõi | “Lần đầu bạn cần biết việc ấy đến đâu rồi, bạn đã làm gì?” |
-| 3. Hậu quả thực tế | “Sau đó việc ấy được bàn giao thế nào? Lúc đó phần việc của bạn đang đến đâu?” |
+| 2. Cách theo dõi       | “Lần đầu bạn cần biết việc ấy đến đâu rồi, bạn đã làm gì?”                                                                  |
+| 3. Hậu quả thực tế     | “Sau đó việc ấy được bàn giao thế nào? Lúc đó phần việc của bạn đang đến đâu?”                                              |
 
 #### Dàn ý một lượt phỏng vấn (15 phút)
 
@@ -95,19 +97,64 @@ Giả thuyết mang sang Chặng 2 là người theo dõi việc sau họp có t
 
 Dùng mỗi câu hỏi phụ khi câu chuyện còn thiếu chi tiết tương ứng. Nếu người tham gia đã kể rõ một phần, chuyển tiếp từ chi tiết cuối họ vừa nhắc.
 
-| Khi người tham gia… | Cách hỏi tiếp |
-| --- | --- |
-| Khen một ý tưởng | “Cảm ơn bạn. Quay lại phần bạn vừa kể, sau đó ai làm tiếp việc ấy?” |
-| Nói chung chung hoặc dự đoán | “Bạn nhớ lần gần nhất chuyện đó xảy ra là khi nào không?” |
-| Đề xuất một tính năng | “Hôm đó bạn muốn làm được việc gì? Lúc ấy bạn đã xử lý thế nào?” |
+| Khi người tham gia…          | Cách hỏi tiếp                                                       |
+| ---------------------------- | ------------------------------------------------------------------- |
+| Khen một ý tưởng             | “Cảm ơn bạn. Quay lại phần bạn vừa kể, sau đó ai làm tiếp việc ấy?” |
+| Nói chung chung hoặc dự đoán | “Bạn nhớ lần gần nhất chuyện đó xảy ra là khi nào không?”           |
+| Đề xuất một tính năng        | “Hôm đó bạn muốn làm được việc gì? Lúc ấy bạn đã xử lý thế nào?”    |
 
 ## Chặng 3 — Thực hiện phỏng vấn
 
 Mỗi thành viên ghép cặp với một người ngoài nhóm, giữ riêng phần mô tả Case 6. Mỗi lượt kéo dài 15 phút rồi hai người đổi vai. Người hỏi ghi lại lượt mình phỏng vấn khi đã được đồng ý. Trong 10 phút cuối, mỗi người hoàn thiện phiếu của mình trước khi quay lại nhóm.
 
-| Người phỏng vấn (mã học viên) | Interview Record | Nơi điền liên kết bản ghi nếu lưu trực tuyến |
-| --- | --- | --- |
-| 2A202603489 | [Phiếu ghi chép](interview/2A202603489-notes.md) | [Liên kết bản ghi](interview/2A202603489-recording-link.md) |
-| 2A202603510 | [Phiếu ghi chép](interview/2A202603510-notes.md) | [Liên kết bản ghi](interview/2A202603510-recording-link.md) |
+| Người phỏng vấn (mã học viên) | Interview Record                                 | Nơi điền liên kết bản ghi nếu lưu trực tuyến                |
+| ----------------------------- | ------------------------------------------------ | ----------------------------------------------------------- |
+| 2A202603489                   | [Phiếu ghi chép](interview/2A202603489-notes.md) | [Liên kết bản ghi](interview/2A202603489-recording-link.md) |
+| 2A202603510                   | [Phiếu ghi chép](interview/2A202603510-notes.md) | [Liên kết bản ghi](interview/2A202603510-recording-link.md) |
 
 Kết thúc lượt hỏi, ghi lại hành động mà người tham gia thực sự đã làm và hệ quả họ kể. Nếu chưa rõ người phụ trách được chốt lúc nào, ghi “chưa rõ”. Chỉ đặt trong ngoặc kép những câu nhớ đúng nguyên văn hoặc đã đối chiếu với bản ghi. Với bản ghi trực tuyến, cấp quyền xem cho giảng viên/TA và giữ liên kết ở chế độ riêng tư.
+
+## Chặng 4 — Chỉnh guide và tổng kết thực hành
+
+### Conversation Guide đã chỉnh sau phỏng vấn
+
+**Phút 0–2 · Tuyển người và xin phép ghi âm.** Chọn một người ngoài nhóm đã họp nhóm để học hoặc làm việc trong bảy ngày gần đây và trực tiếp theo dõi ai làm gì sau buổi họp. Hỏi “Trong bảy ngày qua, buổi họp gần nhất mà sau đó bạn cần theo dõi ai làm phần nào là buổi nào?” Nếu người được ghép chưa gặp tình huống này, nhờ giảng viên đổi cặp. Khi đúng tiêu chí, nói “Mình muốn nghe bạn kể cách nhóm làm tiếp sau buổi họp. Buổi trao đổi khoảng 15 phút. Bạn có đồng ý cho mình ghi âm để xem lại và nộp riêng cho giảng viên hoặc trợ giảng trong bài lab này không?” Chờ người tham gia đồng ý rồi mới ghi âm.
+
+**Phút 2–13 · Theo một việc từ lúc được nhắc đến lúc có kết quả.** Mở đầu bằng “Bạn kể mình nghe về buổi họp đó nhé. Nhóm đang làm gì và sau buổi họp bạn cần theo dõi việc nào?” Khi họ nêu nhiều việc, mời họ chọn một việc cụ thể rồi dùng ba câu hỏi dưới đây.
+
+| Điều cần học                                      | Câu hỏi chính                                                                       | Câu hỏi phụ khi cần                                                                                                                                                                                                    |
+| ------------------------------------------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. Người phụ trách được chốt lúc nào?             | “Đến lúc tan họp, nhóm đã chốt được những gì về việc đó?”                           | “Bạn biết ai phụ trách từ lúc nào? Lúc đó có chuyện gì xảy ra?” Nếu họ nói về một lời dặn hoặc gợi ý, hỏi “Sau khi nghe lời dặn đó, nhóm đã làm gì tiếp?”                                                              |
+| 2. Người theo dõi đã làm gì khi cần biết tiến độ? | “Lần đầu sau buổi họp bạn cần biết việc đó đến đâu, bạn đã làm gì?”                 | “Bạn xem ở đâu hoặc hỏi ai? Sau đó bạn biết được gì?” Nếu họ kể thói quen ghi chú, hỏi “Riêng buổi đó, bạn đã ghi gì, ở đâu? Sau buổi họp bạn đã làm gì với ghi chú đó?”                                               |
+| 3. Cách theo dõi ảnh hưởng thế nào đến công việc? | “Cuối cùng chuyện gì xảy ra với việc đó? Lúc ấy phần việc của bạn diễn ra thế nào?” | Nếu có bàn giao, hỏi “Bạn nhận được phần đó khi nào?” Nếu phải chờ, hỏi “Trong lúc chờ bạn đã làm được những phần nào?” Nếu họ nêu một tình huống có thể xảy ra, hỏi “Bạn nhớ lần nào chuyện đó thực sự xảy ra không?” |
+
+Khi người tham gia đề xuất công cụ hoặc nói họ sẽ dùng một tính năng, quay lại việc họ vừa kể bằng câu “Lúc đó bạn đang cần làm gì và đã xử lý thế nào?”
+
+**Phút 13–15 · Kiểm tra lại câu chuyện.** Nhắc lại việc được nêu lúc nào, ai phụ trách nếu đã rõ, người kể đã làm gì và kết quả ra sao. Mời họ sửa chi tiết còn thiếu hoặc chưa đúng. Nếu còn thời gian, hỏi họ có nhớ một lần khác diễn ra tương tự hay khác đi không.
+
+### Vì sao sửa guide
+
+Trong lượt của Quân, câu hỏi về cách ghi chú “bình thường” kéo câu chuyện sang thói quen dùng Zalo hoặc ứng dụng Ghi chú. Câu hỏi về ảnh hưởng dẫn đến một ví dụ có thể xảy ra. Guide đã chỉnh bám theo một việc trong buổi họp cụ thể để làm rõ nhóm có chốt người phụ trách hay chưa, người kể đã làm gì và điều gì thực sự xảy ra sau đó. [Phiếu phỏng vấn của Quân](interview/2A202603510-notes.md)
+
+[Nhóm bổ sung sau khi đối chiếu lượt của Ba: chi tiết nào từ lượt đó làm nhóm giữ hoặc sửa câu hỏi nào, và vì sao.]
+
+### Practice Reflection
+
+#### Nguyễn Minh Quân — 2A202603510
+
+1. **Câu hỏi mở được tình huống cụ thể.** Mình hỏi “Lần gần nhất bạn thực hiện một cuộc họp online là khi nào?” Người tham gia nhớ được buổi mentor duty cách đó 2–3 ngày và kể thêm rằng họ cần ghi lại vài điều mentor dặn cho nhóm.
+2. **Điểm cần làm tốt hơn.** Khi nghe có lời dặn, mình hỏi cách ghi chú “bình thường” và việc đó có “tốn nhiều thời gian hay phiền phức” không. Lần sau mình sẽ chọn một lời dặn trong đúng buổi đó, hỏi người tham gia đã làm gì với nó sau họp và theo tiếp đến kết quả.
+3. **Chỗ sửa trong guide và lý do.** Guide đã thêm câu hỏi “Riêng buổi đó, bạn đã ghi gì, ở đâu?” và câu hỏi về việc đã làm với ghi chú sau họp. Hai câu này giúp mình lần theo một việc cụ thể để biết nhóm có biến lời dặn thành đầu việc, giao cho ai và xử lý đến đâu.
+
+#### Nguyễn Văn Ba — 2A202603489
+
+1. **Câu hỏi mở được tình huống cụ thể.** [Ba bổ sung câu đã hỏi và tình huống người tham gia kể.]
+2. **Điểm cần làm tốt hơn.** [Ba bổ sung một chỗ hỏi quá chung, dẫn dắt hoặc bỏ lỡ tín hiệu và cách hỏi lại.]
+3. **Chỗ sửa trong guide và lý do.** [Ba bổ sung câu hỏi đã sửa sau khi nhóm đối chiếu hai lượt phỏng vấn và lý do sửa.]
+
+### AI Support Log
+
+| Ai dùng                        | AI hỗ trợ gì                                                                                                                                       | Điểm cần kiểm tra và cách nhóm xử lý                                                                           |
+| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Nguyễn Minh Quân — 2A202603510 | Dùng Codex đối chiếu repo với yêu cầu nộp, tạo cấu trúc `TEAM.md`, chuẩn hóa thư mục `interview/` và soạn phần Chặng 4 dựa trên ghi chép của Quân. | Bản nháp mới dựa trên lượt của Quân. Ghi chép chỉ nêu ước lượng về việc quên và một ví dụ giả định về hậu quả. |
+| [Thành viên bổ sung nếu có]    | [Ghi công cụ và phần việc được hỗ trợ.]                                                                                                            | [Ghi điểm cần sửa và cách đã xử lý.]                                                                           |
